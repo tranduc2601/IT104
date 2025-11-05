@@ -1,0 +1,32 @@
+"use strict";
+Object.defineProperty(exports, "__esModule", { value: true });
+class Circle {
+    constructor(radius) {
+        this.calculateArea = () => {
+            return Math.PI * this.radius * this.radius;
+        };
+        this.calculatePerimeter = () => {
+            return 2 * Math.PI * this.radius;
+        };
+        this.radius = radius;
+    }
+}
+class Rectangle {
+    constructor(width, height) {
+        this.calculateArea = () => {
+            return this.width * this.height;
+        };
+        this.calculatePerimeter = () => {
+            return 2 * (this.width + this.height);
+        };
+        this.width = width;
+        this.height = height;
+    }
+}
+const circle = new Circle(5);
+console.log("Circle Area:", circle.calculateArea());
+console.log("Circle Perimeter:", circle.calculatePerimeter());
+const rectangle = new Rectangle(4, 6);
+console.log("Retangle Area:", rectangle.calculateArea());
+console.log("Rectangle Perimeter:", rectangle.calculatePerimeter());
+//# sourceMappingURL=index.js.map

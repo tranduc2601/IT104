@@ -1,0 +1,30 @@
+.subject-container {
+  background-color: #222; /* nền tối */
+  padding: 20px;
+  border-radius: 10px;
+  width: 300px;
+  margin: 30px auto;
+  text-align: center;
+}
+
+.subject-title {
+  color: white;
+  margin-bottom: 20px;
+  font-size: 24px;
+}
+
+.subject-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.subject-item {
+  background-color: #dff6ff; 
+  margin: 10px 0;
+  padding: 12px;
+  border-radius: 8px;
+  font-size: 18px;
+  color:#50579b;
+  font-weight: 500;
+}

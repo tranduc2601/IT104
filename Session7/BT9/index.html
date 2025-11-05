@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculator</title>
+</head>
+<body>
+    <h2>Calculator App Web</h2>
+    <input type="number" id="num1" placeholder="Nhap so 1"> 
+    <input type="number" id="num2" placeholder="Nhap so 2">
+    <br> 
+    <br>
+    
+    <button onclick="handleCalc('+')">+</button>
+    <button onclick="handleCalc('-')">-</button>
+    <button onclick="handleCalc('*')">*</button>
+    <button onclick="handleCalc('/')">/</button>
+    <button onclick="handleCalc('^')">^</button>
+    <button onclick="handleCalc('√')">√</button>
+    <button onclick="handleCalc('!')">!</button>
+    
+
+    <h3>Result: <span id="result"></span></h3>
+    <script src="index.ts"></script>
+</body>
+</html>

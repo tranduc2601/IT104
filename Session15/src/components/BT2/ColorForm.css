@@ -1,0 +1,38 @@
+.color-form-container {
+  padding: 20px;
+  border: 1px solid black;
+  width: 200px;
+  border-radius: 8px;
+  font-family: Arial, sans-serif;
+}
+
+.color-form-container h3 {
+  margin-bottom: 10px;
+  font-size: 16px;
+  color: #333;
+}
+
+.color-form-container form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.color-form-container input[type="color"] {
+  width: 100%;
+  height: 40px;
+  border: none;
+  cursor: pointer;
+}
+
+.color-form-container button {
+  padding: 5px;
+  border: 1px solid #333;
+  background-color: white;
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+.color-form-container button:hover {
+  background-color: #f2f2f2;
+}

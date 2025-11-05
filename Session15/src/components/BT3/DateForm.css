@@ -1,0 +1,36 @@
+.date-form-container {
+  padding: 20px;
+  border: 1px solid black;
+  width: 250px;
+  border-radius: 8px;
+  font-family: Arial, sans-serif;
+}
+
+.date-form-container h3 {
+  margin-bottom: 10px;
+  font-size: 16px;
+  color: #333;
+}
+
+.date-form-container form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.date-form-container input[type="date"] {
+  padding: 5px;
+  font-size: 14px;
+}
+
+.date-form-container button {
+  padding: 5px;
+  border: 1px solid #333;
+  background-color: white;
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+.date-form-container button:hover {
+  background-color: #f2f2f2;
+}

@@ -1,0 +1,33 @@
+/* Toàn bộ body sẽ đổi màu */
+body.light-theme {
+  background-color: #ffffff;
+  color: #000000;
+}
+
+body.dark-theme {
+  background-color: #121212;
+  color: #ffffff;
+}
+
+/* Container để căn giữa nội dung */
+.theme-container {
+  text-align: center;
+  padding: 40px;
+}
+
+/* Nút bấm */
+button {
+  margin-top: 20px;
+  padding: 12px 20px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: bold;
+  background-color: #2196f3;
+  color: white;
+  transition: background 0.3s ease;
+}
+
+button:hover {
+  background-color: #1976d2;
+}
